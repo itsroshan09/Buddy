@@ -1,0 +1,40 @@
+**Database Name: buddy**
+
+**Developed by CollegeMate**
+
+**Recommended PHP Version 5.6.3**
+
+------------------------------------------
+
+
+**User Login Details**
+
+email: sample@gmail.com
+Password: Sample@09
+
+email: sejal@gmail.com
+Password: Sejal@09
+
+email: user1@gmail.com
+Password: User1@09
+
+---------------------------------------------------
+
+To run project  open XAMPP server
+start Aapche
+start MySQl
+
+
+Go to chrome(or any browser)
+type
+localhost/buddy
+
+---------------------------------
+To see database
+
+type
+
+localhost/phpmyadmin
+
+
+click on buddy   on left side
